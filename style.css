@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    background-color:var(--body-bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    font-family: roboto;
+}
+:root{
+    --blue-violet:blueviolet;
+    --body-bg-color:hsl(210, 2%, 94%);
+    --container-bg-color:white;
+    --text-blue-violet-color:--blue-violet;
+    --icon-color:white;
+    --alert-color:red;
+    --alert-sm-font-size:1.2rem;
+    --alert-lg-font-size:1.25rem;
+    --label-sm-font-size:1.5rem;
+    --label-lg-font-size:2rem;
+    --input-sm-width:8rem;
+    --input-lg-width:12rem;
+    --input-sm-height:5rem;
+    --input-lg-height:6rem;
+    --input-sm-font-size:2rem;
+    --input-lg-font-size:2.5rem;
+    --icon-sm-font-size:4rem;
+    --icon-lg-font-size:6rem;
+    --text-sm-font-size: 4rem;
+    --text-result-sm-font-size:4.5rem;
+    --text-lg-font-size:5rem;
+    --tex-result-lg-font-size:5.5rem;
+    --border-radius-sm:2rem;
+    --border-bottom-right-radius-sm:8rem;
+    --border-bottom-right-radius-lg:13rem;
+}
+.material-symbols-outlined{
+    font-family: 'Material Icons';
+    font-size: var(--icon-sm-font-size) !important;
+    border-radius: 50%;
+    background-color: var(--blue-violet);
+    color: var(--icon-color);
+    transition: all 0.5s;
+    cursor:pointer;
+}
+.material-symbols-outlined:hover{
+    background-color: black;
+}
+.age-calculator__icon{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+    top: -2rem;
+    position: relative;
+}
+
+.age-calculator__container{
+    display: flex;
+    flex-direction: column;
+    border: 0.2rem solid;
+    margin-top: 4rem;
+    width: 30rem;
+    border-radius: var(--border-radius-sm);
+    border: none;
+    border-bottom-right-radius: var(--border-bottom-right-radius-sm);
+    background-color: var(--container-bg-color);
+}
+.age-calculator__display{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 3rem 2rem;
+    padding-bottom: 4rem;
+    border-bottom: 1px solid grey;
+    width: 26rem;
+    margin: auto;
+    position: relative;
+}
+.age-calculator__inputDisplay{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+.age-calculator__input{
+    width: var(--input-sm-width);
+    height: var(--input-sm-height);
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    border-radius: 0.5rem;
+    border: 0.2rem solid grey;
+    font-size: var(--input-sm-font-size);
+    font-weight: bold;
+}
+.age-calculator__inputDisplay .age-calculator__label{
+    font-size: var(--label-sm-font-size);
+    letter-spacing: 0.2rem;
+}
+.age-calculator__inputDisplay .age-calculator__p--red{
+    font-size: var(--alert-font-size);
+    color: var(--alert-color);
+    text-align: center;
+}
+.age-calculator__outputDisplay{
+    padding-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2rem;
+    position: relative;
+    bottom: 2rem;
+}
+.age-calculator__output{
+    font-size: var(--text-sm-font-size);
+    font-weight: bolder;
+}
+.age-calculator__result--purple{
+    color: var(--blue-violet);
+    letter-spacing: 0.15rem;
+    font-weight: 800;
+    font-size: var(--text-result-sm-font-size);
+}
+.error-color{
+    border-color: var(--alert-color);
+}
+@media (min-width:768px) {
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.material-symbols-outlined{
+    font-family: "Material Icons";
+    font-size: var(--icon-lg-font-size) !important;
+    border-radius: 50%;
+    background-color: var(--blue-violet);
+    color: var(--icon-color);
+    cursor: pointer;
+}
+.age-calculator__icon{
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+    top: -2rem;
+    left: 53rem;
+    position: relative;
+}
+.age-calculator__container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    border: 0.2rem solid;
+    margin-top: 0;
+    width: 63rem;
+    border-radius: var(--border-radius-sm);
+    border: none;
+    border-bottom-right-radius: var(--border-bottom-right-radius-lg);
+    background-color: var(--container-bg-color);
+}
+.age-calculator__display{
+    display: flex;
+    justify-content: flex-start;
+    gap: 2.5rem;
+    top: 1rem;
+    bottom: 4rem;
+    left: -0.5rem;
+    padding-left: 0rem;
+    border-bottom: 1px solid grey;
+    width: 53rem;
+    margin: auto;
+    position: relative;
+}
+.age-calculator__inputDisplay{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.age-calculator__input{
+    width: var(--input-lg-width);
+    height: var(--input-lg-height);
+    padding-left: 1.5rem;
+    padding-right: 0.7rem;
+    border-radius: 0.5rem;
+    border: 0.2rem solid grey;
+    font-size: var(--input-lg-font-size);
+    font-weight: bold;
+}
+.age-calculator__label{
+    font-size: var(--label-lg-font-size);
+    letter-spacing: 0.25rem;
+}
+.age-calculator__inputDisplay .age-calculator__p--red{
+    font-size: var(--alert-lg-font-size);
+    color: var(--alert-color);
+    text-align: left;
+}
+.age-calculator__outputDisplay{
+    padding-bottom: 0rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    left: 2.5rem;
+    position: relative;
+    bottom: 4rem;
+}
+.age-calculator__output{
+    font-size: var(--text-lg-font-size);
+    font-weight: bolder;
+}
+.age-calculator__result--purple{
+    color: blueviolet;
+    letter-spacing: 0.25rem;
+    font-weight: 800;
+    font-size: var(--tex-result-lg-font-size);
+}
+.error-color{
+    border-color: var(--alert-color);
+}
+}

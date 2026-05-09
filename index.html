@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <main>
+    <section>
+        <article class="age-calculator">
+            <div class="age-calculator__container">
+                <!-- age calculator input -->
+                <div class="age-calculator__display">
+                    <div class="age-calculator__inputDisplay">
+                        <label for="day" class="age-calculator__label">DAY</label>
+                        <input type="text" class="age-calculator__input" id="day" maxlength="2" placeholder="DD">
+                        <p class="age-calculator__p--red day"></p>
+                    </div>
+                    <div class="age-calculator__inputDisplay">
+                        <label for="month" class="age-calculator__label">MONTH</label>
+                        <input type="text" class="age-calculator__input" id="month" maxlength="2" placeholder="MM">
+                        <p class="age-calculator__p--red month"></p>
+                    </div>
+                    <div class="age-calculator__inputDisplay">
+                        <label for="year" class="age-calculator__label">YEAR</label>
+                        <input type="text" class="age-calculator__input" id="year" maxlength="4" placeholder="YYYY">
+                        <p class="age-calculator__p--red year"></p>
+                    </div>
+                </div>
+                <div class="age-calculator__icon">
+                    <span class="material-symbols-outlined" onclick="getAge()">arrow_cool_down</span>
+                </div>
+                <!-- age calculator output -->
+                <div class="age-calculator__outputDisplay">
+                    <div class="age-calculator__output">
+                        <span id="yearsResult" class="age-calculator__result--purple">--</span> year(s)
+                    </div>
+                    <div class="age-calculator__output">
+                        <span id="monthsResult" class="age-calculator__result--purple">--</span> month(s)
+                    </div>
+                    <div class="age-calculator__output">
+                        <span id="daysResult" class="age-calculator__result--purple">--</span> day(s)
+                    </div>
+                </div>
+            </div>
+        </article>
+    </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
